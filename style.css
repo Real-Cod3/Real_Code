@@ -1656,7 +1656,6 @@ header{
     min-height: 2.5rem;
     margin: 0;
     padding: 0.5rem 0.75rem;
-    color: var(--btn-text);
     text-shadow: 0 0 12px rgba(0, 234, 255, 0.35);
     background: var(--btn);
     border: 1px solid var(--card-border);
@@ -1671,6 +1670,11 @@ header{
     transform: translateY(-2px);
 }
 
+
+.flexSkill .writeupSkill .btnb button a{
+    text-decoration: none;
+    color: var(--btn-text);
+}
 
 
 
