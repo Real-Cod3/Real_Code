@@ -1646,6 +1646,7 @@ header{
 /* Request Now button */
 .flexSkill .writeupSkill .btnb {
     display: flex;
+    gap: 12px;
     justify-content: center;
     margin: 1.5rem 0 0;
 }
@@ -1663,17 +1664,28 @@ header{
     box-shadow: 0 0 8px rgba(0, 234, 255, 0.18);
     cursor: pointer;
     transition: background 0.3s ease, transform 0.3s ease;
+    color: var(--btn-text);
 }
 
-.flexSkill .writeupSkill .btnb button:hover {
+.flexSkill .writeupSkill .btnb button:hover,
+.flexSkill .writeupSkill .btnb a:hover {
     background: var(--btn-hover);
     transform: translateY(-2px);
 }
 
 
-.flexSkill .writeupSkill .btnb button a{
-    text-decoration: none;
+.flexSkill .writeupSkill .btnb a{
     color: var(--btn-text);
+    text-decoration: none;
+    box-sizing: border-box;
+    text-shadow: 0 0 12px rgba(0, 234, 255, 0.35);
+    background: var(--btn);
+    border: 1px solid var(--card-border);
+    border-radius: 8px;
+    box-shadow: 0 0 8px rgba(0, 234, 255, 0.18);
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.3s ease;
+    padding: 12px;;
 }
 
 
@@ -1716,13 +1728,13 @@ header{
 
             overflow: hidden;
 
-            width: 70%;
+            width: 90%;
 
             height: 250px;
 
-            border-radius: 50%;
+            /* border-radius: 50%; */
 
-            margin-left: 15px;
+            /* margin-left: 15px; */
 
             margin-top: 12px;
 
@@ -1732,7 +1744,7 @@ header{
 
         #e-commerce{
 
-            box-shadow: 0 0 25px pink;
+            box-shadow: 0 0 25px red;
 
         }
 
